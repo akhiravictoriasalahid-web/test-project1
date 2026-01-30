@@ -1,118 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF=8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+    <title>My Resume</title>
 </head>
 <body>
-    <!-- header -->
-    <header>
-        <table>
-            <tr>
-                <h1>Junie Victoria Salahid</h1>
-            </tr>
-        </table>
-    </header>
-    <br>
-    <!--CONTACT DETAILS-->
-    <section>
-        <h2>CONTACT DETAILS</h2>
-        <hr>
-        <table>
-            <br>
-            <tr>
-                <td>
-                <h3>Phone Number:</h3>
-                </td>
-                <td>
-                    <p>0763419878</p>
-                </td>
-            </tr>
-             <tr>
-                <td>
-                <h3>E-mail Address:</h3>
-                </td>
-                <td>
-                    <p>einuj27@gmail.com</p>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                <h3>Address:</h3>
-                </td>
-                <td>
-                    <p>Vallgatan 28, Lgh 1101, 28132 Hässleholm</p>
-                </td>
-            </tr>
-        </table>
-    </section>
-    <!--PROFILE-->
-    <section>
-        <h2>PROFILE</h2>
-        <hr>
-        <p>To secure a challenging position that allows me to leverage my strong
-organizational skills, educational background, and ability to collaborate
-effectively with diverse teams. I aim to contribute to a dynamic work
-environment while continuing to develop my professional abilities. My
-goal is to bring value to the organization through strategic planning,
-attention to detail, and excellent interpersonal communication, ensuring
-successful outcomes and long-term growth.
-         </p>
-    </section>
-    <!--WORK EXPERIENCE-->
-    <section>
-        <h2>WORK EXPERIENCE</h2>
-        <hr>
-        <table>
-            <tr>
-                <td>
-                    <h4>Wipro BPO Philippines Limited</h4>
-                </td>
-                <td>
-                    <p>May 12, 2017 = March 27, 2019</p>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <h4>The Results Companies Philippines</h4>
-                </td>
-                <td>
-                    <p>Aug. 8, 2016 = Feb. 28, 2017</p>
-                </td>
-            </tr>
-        </table>
-    </section>
-    <!--EDUCATION-->
-    <section>
-       <h2>EDUCATION</h2>
-       <hr>
-       <table>
-        <tr>
-            <td>
-                <h4>Bachelor of Science in IT</h4>
-                <h5>City of Malabon University
-                    Pampano St. Maya-Maya,
-                    1472 Philippines
-                </h5>
-            </td>
-            <td>
-                <p>2005 = 2006</p>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <h4>2 years in Web Application Development</h4>
-                <h5>AMA Computer Learning Center College
-                    M.C. Briones St. Hi-way Mandaue City,
-                    Cebu Philippines
-                </h5>
-            </td>
-            <td>
-                <p>2006 = 2008</p>
-            </td>
-        </tr>
-       </table>
-    </section>
+    <div class="container">
+
+        <!-- LEFT COLUMN -->
+         <aside class="left">
+            <div class="profile-image">
+                <img src="" alt="profile photo">
+            </div>
+
+            <section class="section">
+                <ul class="contact">
+                    <li><i class="fa fa-phone"></i>+46 76 341 98 78</li>
+                    <li><i class="fa fa-envelope"></i>einuj27@gmail.com</li>  
+                    <li><i class="fa fa-location-dot"></i>Vallgatan 28, Lgh 1101, 28132 Hässleholm</li>
+                </ul>          
+            </section>
+
+            <section class="section">
+                <h3>SKILLS</h3>
+                <ul>
+                    <li>Project Management</li>
+                    <li>Virtual Assistant</li>
+                    <li>Teamwork</li>
+                    <li>Time Management</li>
+                    <li>Social Media</li>
+                    <li>Customer Service</li>
+                    <li>Image Editing</li>
+                    <li>Data Entry</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h3>REFERENCES</h3>
+                <p><strong>Joakim Svensson</strong><br>Swedsafe AB/Production Supervisor<br>Phone: +46703733769</p><br>
+                <p><strong>David Akesson Moncada</strong><br>Swedsafe AB/Production Supervisor<br>Phone: +46 (0)700-42 85 77</p><br>
+                <p><strong>Gerd Larsson</strong><br>Swedsafe AB/Team Leader<br>Phone: +46703733769</p><br>
+            </section>
+         </aside>
+
+         <!-- RIGHT COLUMN -->
+          <main class="right">
+
+            <header class="header">
+                <h1>JUNIE VICTORIA SALAHID</h1>
+                <h3>Front-End Developer</h3>
+            </header>
+
+            <!-- WRAPPER FOR PADDING -->
+             <div class="content">
+
+                <!-- PROFILE -->
+                 <div class="block">
+                    <div class="block-title">
+                        <i class="fa fa-user"></i>
+                        <span>PROFILE</span>
+                    </div>
+
+                    <p class="profile-text">To secure a challenging position that allows me to leverage my strong organizational skills, educational background, and ability to collaborate effectively with diverse teams. I aim to contribute to a dynamic work environment while continuing to develop my professional abilities. My goal is to bring value to the organization through strategic planning, attention to detail, and excellent interpersonal communication, ensuring successful outcomes and long-term growth.</p>
+                 </div>
+
+                 <!-- EXPERIENCE -->
+                  <div class="block">
+                    <div class="block-title">
+                        <i class="fa fa-briefcase"></i>
+                        <span>WORK EXPERIENCE</span>
+                    </div>
+
+                    <div class="timeline">
+
+                        <div class="item">
+                            <h4>SwedSafe AB<span>JAN 2022 - JAN 2024</span></h4>
+                            <p>Nordanväg 7 Tyringe, 282 35 Sweden</p>
+                            <ul>
+                                <li>Manufacturing process and product packaging</li>
+                                <li>Quality control</li>
+                                <li>Packaging, labeling, and storage</li>
+                            </ul>
+                        </div>
+
+                        <div class="item">
+                            <h4>Wipro BPO Philippines Limited<span>May 12,2017 - Mar.27,2019</span></h4>
+                            <p>Mindanao Ave, Cebu City, Philippines</p>
+                            <p><strong>BestBuy / CSA</strong></p>
+                            <ul>
+                                <li>Renewal of the Protection Plan</li>
+                                <li>Set up instore appointment</li>
+                                <li>Cancellation of the Protection Plan</li>
+                                <li>Processing Refund, of the customer</li>
+                            </ul>
+                        </div>
+
+                        <div class="item">
+                            <h4>The Results Companies<span>Aug.8, 2016 - Feb.28, 201</span></h4>
+                            <p>One World Bldg. The Mactan Newtown<br>Brgy. Mactan, Lapu-lapu City, Philippines</p>
+                            <p><strong>Target Retail / CSR</strong></p>
+                            <ul>
+                                <li>Order taking</li>
+                                <li>Checked the status of the order</li>
+                                <li>Processing Refund and Replacement</li>
+                            </ul>
+                        </div>
+
+                        <div class="item">
+                            <h4>Sykes Asia Inc.<span>Feb.8, 2016 - July 31, 2016</span></h4>
+                            <p>Synergis building, F. Cabahug St.Mabolo, Cebu City, Philippines</p>
+                            <p><strong>Frontier Communication / CSR / TSR</strong></p>
+                            <ul>
+                                <li>Explaining the bill</li>
+                                <li>Accepting payments</li>
+                                <li>Processing adjustment of the bill</li>
+                                <li>Basic telephone troubleshooting</li>
+                            </ul>
+                        </div>
+                    </div>
+                  </div>
+
+                  <!-- EDUCATION -->
+                   <div class="block">
+                    <div class="block-title">
+                        <i class="fa fa-graduation-cap"></i>
+                        <span>EDUCATION BACKGROUND</span>
+                    </div>
+
+                    <div class="timeline">
+                        <div class="item">
+                            <h4>Bachelor of Science in IT<span>2005 - 2006</span></h4>
+                            <p>City of Malabon University<br>Pampano St. Maya-Maya,1472 Philippines</p>
+                        </div>
+
+                        <div class="item">
+                            <h4>Web Application Development<span>2006- 2008</span></h4>
+                            <p>AMA Computer Learning Center College<br>M.C. Briones St. Hi-way Mandaue City,Cebu Philippines</p>
+                        </div>
+                    </div>
+                   </div>
+             </div>
+          </main>
+    </div>
 </body>
 </html>
